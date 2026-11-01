@@ -18,11 +18,10 @@
 6009|Bahnhof Speising|Wolkersbergenstraße|60202913
 407|Bernhardtstalgasse|Matthäusgasse~Wolkersbergenstraße|60201598
 411|Bernhardtstalgasse|Matthäusgasse~Wolkersbergenstraße|60201598
-7008|Bhf.Rdh. / Halle III - A|Matthäusgasse~Wolkersbergenstraße|60200067
 832|Blechturmgasse|Matthäusgasse~Wolkersbergenstraße|60200145
 848|Blechturmgasse|Matthäusgasse~Wolkersbergenstraße|60200145
 461|Burggasse, Stadthalle U|Matthäusgasse~Wolkersbergenstraße|60200188
-628|Burggasse, Stadthalle U|Matthäusgasse|60200188
+628|Burggasse, Stadthalle U|Matthäusgasse~Wolkersbergenstraße|60200188
 14|Burgring|Matthäusgasse|60200190
 50|Burgring|Wolkersbergenstraße|60200190
 301|Columbusplatz|Matthäusgasse|60200211
@@ -165,7 +164,7 @@
 1477|Urban-Loritz-Platz|Matthäusgasse~Wolkersbergenstraße|60201413
 1550|Urban-Loritz-Platz|Matthäusgasse~Wolkersbergenstraße|60201413
 462|Urban-Loritz-Platz|Wolkersbergenstraße|60201413
-485|Urban-Loritz-Platz|Matthäusgasse|60201413
+485|Urban-Loritz-Platz|Matthäusgasse~Wolkersbergenstraße|60201413
 1731|Versorgungsheimplatz|Matthäusgasse~Wolkersbergenstraße|60201424
 1736|Versorgungsheimplatz|Matthäusgasse~Wolkersbergenstraße|60201424
 1727|Wattmanngasse|Matthäusgasse~Wolkersbergenstraße|60201453

@@ -5276,6 +5276,7 @@
 162|461|62|Matthäusgasse
 162|628|62|Matthäusgasse
 162|461|62|Wolkersbergenstraße
+162|628|62|Wolkersbergenstraße
 162|14|62|Matthäusgasse
 162|50|62|Wolkersbergenstraße
 162|301|62|Matthäusgasse
@@ -5520,6 +5521,7 @@
 162|1477|62|Wolkersbergenstraße
 162|1550|62|Wolkersbergenstraße
 162|462|62|Wolkersbergenstraße
+162|485|62|Wolkersbergenstraße
 162|1731|62|Matthäusgasse
 162|1736|62|Matthäusgasse
 162|1731|62|Wolkersbergenstraße
@@ -13040,7 +13042,6 @@
 575|2517|N75|Oper, Karlsplatz >
 575|5606|N75|Gasometer U
 575|5606|N75|Oper, Karlsplatz >
-575|1495|N75|Gasometer U
 575|296|N75|Gasometer U
 575|297|N75|Oper, Karlsplatz >
 575|1503|N75|Gasometer U
@@ -13053,3 +13054,4 @@
 575|338|N75|Gasometer U
 575|298|N75|Oper, Karlsplatz >
 575|2507|N75|Gasometer U
+575|5088|N75|Oper, Karlsplatz >
