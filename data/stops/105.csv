@@ -20,12 +20,12 @@
 6502|Bahnhof Floridsdorf|Praterstern S U|60202921
 6004|Bahnhof Gürtel|Joachimsthalerplatz|60202918
 6008|Bahnhof Rudolfsheim|Joachimsthalerplatz|60202915
-6024|Bahnhof Rudolfsheim (Bedarf)|Praterstern S U|60200067
 1458|Baumgarten|Praterstern S U|60200358
 1465|Baumgarten|Joachimsthalerplatz~Praterstern S U|60200358
 1545|Baumgarten|Joachimsthalerplatz|60200358
 1446|Beingasse|Joachimsthalerplatz~Praterstern S U|60200458
 1476|Beingasse|Joachimsthalerplatz~Praterstern S U|60200458
+7008|Bhf.Rdh. / Halle III - A|Joachimsthalerplatz~Praterstern S U|60200067
 272|Blindengasse|Joachimsthalerplatz|60200148
 377|Blindengasse|Praterstern S U|60200148
 1452|Breitensee S|Praterstern S U|60200166
@@ -108,7 +108,6 @@
 1473|Johnstraße U|Joachimsthalerplatz|60200606
 249|Josefstädter Straße U|Praterstern S U|60200615
 273|Josefstädter Straße U|Joachimsthalerplatz|60200615
-365|Josefstädter Straße U|Joachimsthalerplatz~Praterstern S U|60200615
 458|Josefstädter Straße U|Joachimsthalerplatz~Praterstern S U|60200615
 362|Kaiserstraße|Joachimsthalerplatz|60200646
 374|Kaiserstraße|Praterstern S U|60200646
